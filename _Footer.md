@@ -1,0 +1,1 @@
+Problems using bootstrapping Shipkit? Please help us and [create GitHub issue](https://github.com/mockito/shipkit-bootstrap/issues). We prefer GitHub issues but you can also email us at shipkit@googlegroups.com. Thank you in advance!
