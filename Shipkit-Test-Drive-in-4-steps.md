@@ -11,7 +11,7 @@ From GitHub Web UI fork this repo and clone it to your computer:
 ## 2. Dummy change
 
 Check out new branch, make some dummy change, commit and push to remote repo.
-If you are feeling lazy just can copy & run below:
+If you are feeling lazy just copy & run below:
 
 ```
 git checkout -b shipkit-testing
