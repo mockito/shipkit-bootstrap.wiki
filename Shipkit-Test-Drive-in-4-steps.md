@@ -32,6 +32,10 @@ In GitHub, open PR with the dummy change pushed in the previous step:
 
 ![](https://github.com/mockito/shipkit-images/raw/master/bootstrap-guide/06-open-pull-request.png)
 
+Merge it right away:
+
+![](https://github.com/mockito/shipkit-images/raw/master/bootstrap-guide/08-merge.png)
+
 ***
 
 ## 4. Ship it
