@@ -1,1 +1,1 @@
-See [how to use Shipkit Bootstrap Project](https://github.com/mockito/shipkit-bootstrap/blob/master/README.md).
+See main README.md on [how to use Shipkit Bootstrap Project](https://github.com/mockito/shipkit-bootstrap/blob/master/README.md).
